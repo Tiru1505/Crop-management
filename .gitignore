@@ -1,0 +1,7 @@
+ann_env/
+__pycache__/
+.vscode/
+
+*.pyc
+*.pkl
+*.h5
